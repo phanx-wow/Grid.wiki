@@ -1,5 +1,3 @@
-## What is Grid?
-
 **Grid is the original compact unit frame addon for World of Warcraft.**
 
 The compact grid of units lets you select a group member quickly, while keeping a good overview of the whole group. Grid is designed to show you only what you need to know, and not overload you with irrelevant information. It is highly configurable, letting you customize what is shown, and how it's shown. There are also many [plugins](https://wow.curseforge.com/addons/grid/pages/list-of-grid-plugins/) that add even more features.
