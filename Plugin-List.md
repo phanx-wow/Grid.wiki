@@ -1,4 +1,5 @@
-> If you know of a plugin that isn't listed here, please edit this page to add it! If a plugin listed here is broken and abandoned, or no longer relevant, please edit this page to remove it.
+> If you know of a plugin that isn't listed here, please edit this page to add it!  
+> If a plugin listed here is broken and abandoned, or no longer relevant because of changes in Grid or WoW, please edit this page to remove it.
 
 **This page aims to list all current plugins for Grid.** Browse plugins by category, or use your browser's "find in page" feature to search for keywords on this page.
 
@@ -208,32 +209,3 @@ Allows you to set the refresh rate of the health bars on Grid.
 **GridTooltip**  
 Adds tooltips for debuffs which are displayed at the center icon indicator.  
 [Curse](http://www.curse.com/addons/wow/gridtooltip) / [WowAce](http://www.wowace.com/addons/gridtooltip/)
-
-## Duplicate Plugins
-
-These plugins are up to date, but provide features that already exist in Grid. If you are the author of one of these plugins, maybe you just didn't realize this feature was already added to Grid? Or if your plugin provides some advantage over the built-in feature, consider submitting a feature request to have the built-in feature improved, or at least update your download page to explain why anyone should use your plugin instead of the built-in feature!
-
-**GridStatusAbsorbShields**  
-Scans buff tooltips and determines the sum of all absorb shields on every player in the raid.  
-[CurseForge](http://wow.curseforge.com/addons/gridstatusabsorbshields/)  
-**NOTE:** Grid already provides this feature in a *much* more efficient way. Grid > Status > Absorbs
-
-**GridStatusDungeonDebuff**  
-Shows non-dispellable debuffs for dungeons (by default Grid only shows dispellable debuffs).  
-[CurseForge](http://wow.curseforge.com/addons/gridstatusdungeondebuff/)  
-**NOTE:** You can disable the "only dispellable" filter in Grid by simply unchecking a box. Grid > Status > Debuff Type: Magic > Uncheck "Show only dispellable"
-
-**GridStatusDungeonRole**  
-Adds indicators for the Blizzard Dungeon Finder assigned roles to party member Grid unit frames.  
-[CurseForge](http://wow.curseforge.com/addons/gridstatusdungeonrole/)  
-**NOTE:** Grid already provides this feature. Grid > Status > Role
-
-**GridStatusRole**  
-Adds a role status based on talent specializations to Grid.  
-[WowAce](http://www.wowace.com/addons/gridstatusrole/)  
-**NOTE:** This feature is only useful if your raid does not use the normal role assignment feature built into the game, or if you have a strong need for an additional way to distinguish between melee and ranged DPS.
-
-**GridStatusTotalAbsorbs**  
-Generates a text value and a bar value for absorbs on the unit.  
-[CurseForge](http://wow.curseforge.com/addons/gridstatustotalabsorbs/)  
-**NOTE:** Grid already provides this feature. Grid > Status > Absorbs
