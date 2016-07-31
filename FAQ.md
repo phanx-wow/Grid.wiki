@@ -1,5 +1,6 @@
 - [How do I add more buffs/debuffs?](#how-do-i-add-more-buffsdebuffs)
 - [Why doesn't Grid have power bars?](#why-doesnt-grid-have-power-bars)
+- [Why doesn't Grid have a configuration mode?](#why-doesnt-grid-have-a-configuration-mode)
 - [Why do incoming heals sometimes show the wrong amount?](#why-do-incoming-heals-sometimes-show-the-wrong-amount)
 - [Why do incoming heals include HoT ticks?](#why-do-incoming-heals-include-hot-ticks)
 
@@ -26,6 +27,13 @@ The developers of Grid do not feel that power bars for your party/raid members a
 Furthermore, as the game has evolved over the years, mana has become increasingly irrelevant. Mana-restoring abilities like Innervate and Mana Tide have been changed or removed from the game, and many classes/specs don't even use mana anymore.
 
 If you really, absolutely think you cannot play without power bars for your group members, [there's a plugin for that](https://wow.curseforge.com/addons/grid/pages/list-of-grid-plugins/).
+
+
+## Why doesn't Grid have a configuration mode?
+
+Grid is written using Blizzard's "secure group headers" system, which doesn't support showing frames whose units don't currently exist, so there's no real way to show all the frames for a 40-player raid group while you're standing solo at the mailbox in town. In order for Grid to offer a "configuration mode" with dummy frames, the addon would have to be essentially rewritten from the ground up in a completely different way. It would be a lot of work, and we don't think it's worth it.
+
+You can do almost all of your configuration while solo (simply change your "Solo Layout" to anything other than "None" to see a frame for yourself) and make minor adjustments during downtime in your raid. If you really need to spend a lot of time setting things up with a full set of frames, join an Alterac Valley battle and sit in the spawn cave.
 
 
 ## Why do incoming heals sometimes show the wrong amount?
