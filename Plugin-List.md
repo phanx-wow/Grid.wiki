@@ -1,5 +1,4 @@
-> If you know of a plugin that isn't listed here, please edit this page to add it!  
-> If a plugin listed here is broken and abandoned, or no longer relevant because of changes in Grid or WoW, please edit this page to remove it.
+> If you know of a plugin that isn't listed here, please edit this page to add it! If a plugin listed here is broken and abandoned, or no longer relevant because of changes in Grid or WoW, please edit this page to remove it.
 
 **This page aims to list all current plugins for Grid.** Browse plugins by category, or use your browser's "find in page" feature to search for keywords on this page.
 
