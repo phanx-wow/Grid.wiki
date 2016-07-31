@@ -1,3 +1,10 @@
+- [How do I add more buffs/debuffs?](#how-do-i-add-more-buffsdebuffs)
+- [Why doesn't Grid have power bars?](#why-doesnt-grid-have-power-bars)
+- [Why do incoming heals sometimes show the wrong amount?](#why-do-incoming-heals-sometimes-show-the-wrong-amount)
+- [Why do incoming heals include HoT ticks?](#why-do-incoming-heals-include-hot-ticks)
+
+--------------------------------
+
 ## How do I add more buffs/debuffs?
 
 Grid can track and show any buff or debuff, not just the pre-configured ones. To add another buff:
