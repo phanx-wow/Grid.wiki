@@ -1,0 +1,20 @@
+## How do I add more buffs/debuffs?
+
+Grid can track and show any buff or debuff, not just the pre-configured ones. To add another buff:
+
+1. Open the Grid options window (`/grid`)
+2. Click the "Status" tab
+2. Select "Auras" in the list on the left
+3. Click the box on the right labeled "Add new buff" or "Add new debuff"
+4. Type the name of the buff or debuff
+5. Press enter or click the "OK" button
+
+Your newly added buff or debuff will now appear in the Auras list on the left. Click on it to configure its color, priority, and other options like any other status. It will also appear in the list of statuses to assign to any indicator.
+
+## Why doesn't Grid have power bars?
+
+The developers of Grid do not feel that power bars for your party/raid members are useful. In any situation where you might need to know about another player's low mana, you can use the "Low mana alert" status instead, which will only activate when a player's mana falls below the specified percent, and there are no situations where you need to know about another player's rage or energy.
+
+Furthermore, as the game has evolved over the years, mana has become increasingly irrelevant. Mana-restoring abilities like Innervate and Mana Tide have been changed or removed from the game, and many classes/specs don't even use mana anymore.
+
+If you really, absolutely think you cannot play without power bars for your group members, [there's a plugin for that](https://wow.curseforge.com/addons/grid/pages/list-of-grid-plugins/).
