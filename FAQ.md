@@ -11,6 +11,7 @@ Grid can track and show any buff or debuff, not just the pre-configured ones. To
 
 Your newly added buff or debuff will now appear in the Auras list on the left. Click on it to configure its color, priority, and other options like any other status. It will also appear in the list of statuses to assign to any indicator.
 
+
 ## Why doesn't Grid have power bars?
 
 The developers of Grid do not feel that power bars for your party/raid members are useful. In any situation where you might need to know about another player's low mana, you can use the "Low mana alert" status instead, which will only activate when a player's mana falls below the specified percent, and there are no situations where you need to know about another player's rage or energy.
@@ -18,3 +19,15 @@ The developers of Grid do not feel that power bars for your party/raid members a
 Furthermore, as the game has evolved over the years, mana has become increasingly irrelevant. Mana-restoring abilities like Innervate and Mana Tide have been changed or removed from the game, and many classes/specs don't even use mana anymore.
 
 If you really, absolutely think you cannot play without power bars for your group members, [there's a plugin for that](https://wow.curseforge.com/addons/grid/pages/list-of-grid-plugins/).
+
+
+## Why do incoming heals sometimes show the wrong amount?
+
+Incoming heal amounts come from the game client itself, and Grid has way to tell if they are missing or wrong. Feel free to report any missing or wrong amounts to Blizzard in the official WoW Bug Report forum.
+
+
+## Why do incoming heals include HoT ticks?
+
+The game client doesn’t distinguish between direct healing and periodic healing, so Grid has to make assumptions based on the healing amount in order to filter out HoT ticks. By default, healing for less than 10% of the unit’s total health is hidden.
+
+You can change this setting by adjusting the “Minimum value” setting for the “Incoming Heals” status. If you’ve checked this setting, and still think you should be seeing some heals, it’s probably Blizzard’s fault; see the question above.
