@@ -4,9 +4,9 @@ Welcome, new Grid user! This guide will walk you through the basics of configuri
 
 ## Concepts and Terms
 
-Grid is based on the concept of **statuses** and **indicators**. You'll see these terms appear in the options menus, so it's important to know what they are. A **status** is a piece of information, such as a unit's health or aggro status. An **indicator** is a part of the unit frame that can display information, such as the health bar or the center text.
+Grid is based on the concept of **statuses** and **indicators**. You'll see these terms appear in the options menus, so it's important to know what they are. A status is a piece of information, such as a unit's health or aggro status. An indicator is a part of the unit frame that can display information, such as the health bar or the center text.
 
-More than one status can be assigned to one indicator, and one status can be assigned to more than one indicator. This is where the **priority** system comes into play. Each status is assigned a //priority// level. Each indicator will show the highest-priority status active at any given time.
+More than one status can be assigned to one indicator, and one status can be assigned to more than one indicator. This is where the **priority** system comes into play. Each status is assigned a priority level. Each indicator will show the highest-priority status active at any given time.
 
 **For example:** The Power Word: Shield and Weakened Soul statuses show you when those auras (buffs or debuffs) are active on a particular unit. If you assign both statuses to the Bottom Left Corner indicator, and give them priority levels of 90 and 80, respectively, then when you cast Power Word: Shield on a unit, you will only see the Power Word: Shield status, until the shield is absorbed or expires, at which time you will then see the Weakened Soul status until it ends.
 
