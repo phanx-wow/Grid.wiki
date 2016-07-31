@@ -1,4 +1,4 @@
-The most recent version notes can be found in [CHANGELOG.md](https://github.com/Phanx/Grid/blob/master/CHANGELOG.md) or in the [Git commit log](https://github.com/Phanx/Grid/commits/master). Older version notes are listed here for historical purposes.
+The most recent version notes can be found in [CHANGELOG.md](https://github.com/Phanx/Grid/blob/master/CHANGELOG.md) or in the [Git commit log](https://github.com/Phanx/Grid/commits/master). Older version notes are listed here for historical purposes. This page will only be updated when the primary changelog is pruned.
 
 ### Version 6.2.0.1754-beta
 
@@ -189,3 +189,20 @@ The most recent version notes can be found in [CHANGELOG.md](https://github.com/
 * Increased the default width of the config frame to prevent random wrapping bugs.
 * [API] Status parameter may be passed as either the traditional argument list, or as a table.
 * [API] Status "range" parameter is now treated as a boolean, not a number.
+
+## Even Older Versions
+
+See the [Git commit log](https://github.com/Phanx/Grid/commits/master).
+
+## The Origins of Grid
+
+Follow me back in time to early October 2006. The Burning Crusade is expected to arrive in late November, and we've just found out that emergency monitors (like Squishy) and smart debuff curing (like Detox) aren't going to work when the expansion is released due to some fairly major changes in the UI.
+
+> Action buttons and targeting frames are "protected", and may not be programmatically moved, shown or hidden, or have their action changed while in combat.
+
+Maia starts discussing ideas for a new addon to replace Squishy and Detox. This new addon is Grid.
+
+- **It is compact.** A compact grid of units lets you select a target quickly.
+- **It displays as much information as possible without overloading the user.** A good healer needs a lot of information to make healing decisions.
+- **It is customizable.** You should be able to see what you want, where you want, how you want.
+- **It is modular.** The easier it is to add new features, the more likely features will be added.
