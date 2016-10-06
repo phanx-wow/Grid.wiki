@@ -22,11 +22,11 @@ If the problem *does not* happen with default settings, please include your save
 
 ### 5. Install [Bugger](https://mods.curse.com/addons/wow/bugger) to check for Lua error messages.
 
-If you already have BugSack, Swatter, or a similar addon installed, you can use that instead.
+If you already have BugSack, Swatter, or a similar addon installed, you can use that instead. (Prior to the Legion expansion, the game itself had an option to display Lua errors, albeit in an intrusive and limited way, but this option was removed, so an addon is required now.)
 
-If you absolutely do not want to (or can&#8217;t) install a custom error display, please at least enable the &#8220;Show Lua Errors&#8221; option under Interface Options » Help, and mention in your report that you don&#8217;t have a custom error display, so we know we still need to check for certain types of errors; the default error display does not show errors that occur early in the loading process.
+These error messages are invaluable to addon authors, since they often pinpoint exactly what the problem is, and exactly where it happens in the addon's source code.
 
-You should only include the *first* error message that appears. Usually, subsequent errors are actually caused by the first error, and do not actually indicate a separate bug in Grid.
+You should only include the *first* error message that appears. Any additional errors are usually caused by the first error, and do not provide any further insight into the problem.
 
 Please **do not** include the lists of local variables or installed addons that may be shown after the actual error message. This information is almost never useful, and just clutters up your report.
 
@@ -55,4 +55,4 @@ The following information should be provided in any new bug report. Remember, th
 
 #### Submitting Patches:
 
-If you&#8217;ve already fixed the bug yourself, please [fork the repo on GitHub](https://github.com/Phanx/Grid), submit your changes there, and submit a pull request. Alternatively, attach a patch file or your modified Grid file(s) to your ticket.
+If you&#8217;ve already fixed the bug yourself, please [fork the repo on GitHub](https://github.com/phanx-wow/Grid), submit your changes there, and submit a pull request. Alternatively, attach a patch file or your modified Grid file(s) to your ticket.
